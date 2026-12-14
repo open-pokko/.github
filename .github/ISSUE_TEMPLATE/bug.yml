@@ -1,0 +1,46 @@
+name: Bug
+description: Something doesn't work as it should
+labels: [bug, needs triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time! English and French are both fine.
+        A security problem? Please [report it privately](https://github.com/open-pokko/open-pokko/security/advisories/new).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: And what did you expect instead? A screenshot helps.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen
+      placeholder: |
+        1. Open…
+        2. Click…
+        3. See…
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "Open-Pokko: Settings, at the bottom of the menu. Nest: the release you downloaded. Otherwise, the commit."
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Your setup
+      description: System, Docker or not, browser, AI provider and model if they matter.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: "For example `docker compose logs --tail 100 pokko`. Remove keys, tokens, addresses and private messages first."
+      render: text

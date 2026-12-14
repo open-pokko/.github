@@ -1,0 +1,41 @@
+{
+  "all": [
+    ["bug", "d73a4a", "Something doesn't work as it should"],
+    ["enhancement", "a2eeef", "Something new, or something to improve"],
+    ["documentation", "0075ca", "The documentation or the README"],
+    ["translation", "bfd4f2", "Languages and wording"],
+    ["accessibility", "0e8a16", "Keyboard, screen readers, contrast"],
+    ["performance", "fbca04", "Too slow, or uses too much"],
+    ["security", "b60205", "Hardening. Vulnerabilities are reported privately"],
+    ["dependencies", "0366d6", "Updates of libraries, images or actions"],
+    ["breaking change", "e11d21", "People will have to do something when updating"],
+    ["good first issue", "7057ff", "A good way to start"],
+    ["help wanted", "008672", "Nobody is on it, go ahead"],
+    ["needs triage", "ededed", "Not looked at yet"],
+    ["needs info", "d876e3", "Waiting for details from the author"],
+    ["blocked", "6a737d", "Waiting for something else"],
+    ["priority: high", "b60205", "To do first"],
+    ["priority: low", "c2e0c6", "Nice to have"],
+    ["question", "d876e3", "Better in Discussions"],
+    ["duplicate", "cfd3d7", "Already reported"],
+    ["invalid", "e4e669", "Not for here, or can't be reproduced"],
+    ["wontfix", "ffffff", "Won't be done"]
+  ],
+  "open-pokko": [
+    ["area: chat", "c5def5", "Conversations, groups, files"],
+    ["area: ai", "c5def5", "AI providers, models, tools"],
+    ["area: connectors", "c5def5", "Services, servers, triggers"],
+    ["area: bots", "c5def5", "Discord and Telegram"],
+    ["area: missions", "c5def5", "Agenda, missions, reminders"],
+    ["area: install", "c5def5", "Docker, updates, backups"]
+  ],
+  "nest": [
+    ["os: linux", "fef2c0", "Linux only"],
+    ["os: windows", "fef2c0", "Windows only"],
+    ["os: macos", "fef2c0", "macOS only"]
+  ],
+  "shop": [
+    ["new pok", "ff6b4a", "A Pok to review"],
+    ["pok update", "ffb3a1", "A change to a Pok already in the Shop"]
+  ]
+}

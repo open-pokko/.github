@@ -1,0 +1,28 @@
+name: Idea
+description: Something new, or something to improve
+labels: [enhancement, needs triage]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: The need matters more than the solution. English and French are both fine.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+    validations:
+      required: true
+  - type: textarea
+    id: else
+    attributes:
+      label: Anything else
+      description: What you do today instead, an example from another app, a sketch…
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Would you like to help?
+      options:
+        - label: I can work on it

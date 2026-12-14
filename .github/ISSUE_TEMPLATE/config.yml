@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/open-pokko/open-pokko/discussions/categories/q-a
+    about: Something isn't clear, or you can't get it to work.
+  - name: Report a security problem
+    url: https://github.com/open-pokko/open-pokko/security/advisories/new
+    about: Privately, never in a public issue.
