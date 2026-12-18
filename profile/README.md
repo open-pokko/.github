@@ -35,6 +35,8 @@ Only the first one is needed. Add the others when you want them.
 | **[chirp](https://github.com/open-pokko/chirp)** | A voice and ears, running on your own machine |
 | **[shop](https://github.com/open-pokko/shop)** | New friends: Poks made by the community, checked before they move in |
 
+And **[pip](https://github.com/open-pokko/pip)**, the bot that looks after our Discord.
+
 ## Join in
 
 **[Come say hi on Discord](https://discord.gg/SmmC2MztSM)**: help, ideas, and the place to start if you want to contribute.
