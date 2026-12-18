@@ -1,5 +1,5 @@
 # The door of every repository: closes the pull requests of people we don't know yet,
-# unless a maintainer assigned them the issue first. Each repository calls it from its own gate.yml.
+# unless a maintainer assigned them the issue first, after meeting them on Discord. Each repository calls it from its own gate.yml.
 #
 # It passes every 15 minutes rather than on each pull request: GitHub blocks pull_request_target
 # on public repositories, for good reasons, and a fork's pull_request cannot close anything.
@@ -42,7 +42,7 @@ jobs:
             gh api "repos/$REPO/issues/$pr/comments" --silent -f body="<!-- gate -->
           Thanks for your interest! This pull request was closed automatically: $1
 
-          For a first contribution, comment on an issue, say in your own words how you would do it, and wait for a maintainer to assign it to you. Then open your pull request with \`Closes #<issue>\` in its description. The [guide](https://github.com/open-pokko/.github/blob/main/CONTRIBUTING.md) explains why.
+          To contribute, you need to be on our Discord: introduce yourself there, and a maintainer will assign you an issue. Then open your pull request with \`Closes #<issue>\` in its description. The [guide](https://github.com/open-pokko/.github/blob/main/CONTRIBUTING.md#your-first-contribution) has the steps.
 
           Think this is a mistake? Reply here, a person will read it."
           }

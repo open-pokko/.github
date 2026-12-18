@@ -18,12 +18,13 @@ Looking for a first task? Try the issues labelled [good first issue](https://git
 
 Use the tools you like, AI included: what we want is a person behind the change, not an agent working on its own. So, until a first change of yours is merged in a repository:
 
-1. **Comment on the issue** you want, or open one. Say in your own words how you would do it. No need to be an expert, questions are welcome.
-2. **Wait until a maintainer assigns it to you**, before you write the code.
-3. **Stay behind your change.** If an AI helped, read the code, test it, and be ready to explain it and answer the review yourself.
-4. Put `Closes #<issue>` in the description of your pull request.
+1. **Join our Discord.** It is required to contribute: we like to know who we build with. The server is opening soon, and the invitation will be right here. Until then, we are not taking new contributors.
+2. **Introduce yourself** in `join-the-crew`: your GitHub name, the issue you want, and how you would do it, in your own words. No need to be an expert, questions are welcome.
+3. **Wait until a maintainer assigns you the issue**, before you write the code.
+4. **Stay behind your change.** If an AI helped, read the code, test it, and be ready to explain it and answer the review yourself.
+5. Put `Closes #<issue>` in the description of your pull request.
 
-A pull request from a bot, or without an issue assigned to its author, is closed automatically. If that was a mistake, reply on it: a person reads it. This is also true for a typo or a Pok for the Shop: open an issue, it only takes a minute.
+A pull request from a bot, or without an issue assigned to its author, is closed automatically. If that was a mistake, reply on it: a person reads it. This is also true for a typo or a Pok for the Shop. Reporting a bug or suggesting an idea doesn't need Discord.
 
 ## Sending a change
 
