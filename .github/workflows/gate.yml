@@ -1,0 +1,66 @@
+# The door of every repository: closes the pull requests of people we don't know yet,
+# unless a maintainer assigned them the issue first. Each repository calls it from its own gate.yml.
+#
+# It runs with write access on pull requests from strangers (pull_request_target): never check out
+# or run their code here, and only read their text through variables.
+#
+# It only looks when a pull request is opened: a maintainer who reopens one has the last word.
+name: Gate
+
+on:
+  pull_request_target:
+    types: [opened]
+  workflow_call:
+
+permissions:
+  issues: read
+  pull-requests: write
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          KIND: ${{ github.event.pull_request.user.type }}
+          KNOWN: ${{ github.event.pull_request.author_association }}
+          BRANCH: ${{ github.event.pull_request.head.ref }}
+          BODY: ${{ github.event.pull_request.body }}
+        run: |
+          set -euo pipefail
+
+          # CONTRIBUTOR: someone who already had a change merged here.
+          case "$KNOWN" in OWNER|MEMBER|COLLABORATOR|CONTRIBUTOR) echo "Known: $KNOWN"; exit 0 ;; esac
+          if [ "$AUTHOR" = "dependabot[bot]" ]; then echo "Dependabot"; exit 0; fi
+
+          refuse() {
+            echo "Closed: $1"
+            gh api "repos/$REPO/issues/$PR/comments" --silent -f body="Thanks for your interest! This pull request was closed automatically: $1
+
+          For a first contribution, comment on an issue, say in your own words how you would do it, and wait for a maintainer to assign it to you. Then open your pull request with \`Closes #<issue>\` in its description. The [guide](https://github.com/open-pokko/.github/blob/main/CONTRIBUTING.md) explains why.
+
+          Think this is a mistake? Reply here, a person will read it."
+            gh api -X PATCH "repos/$REPO/pulls/$PR" --silent -f state=closed
+            exit 0
+          }
+
+          if [ "$KIND" = "Bot" ]; then refuse "we don't accept pull requests from bots."; fi
+
+          # The signatures that coding agents leave by default. An agent that hides them
+          # still needs a maintainer to assign it an issue.
+          agents='^(claude|codex|copilot|cursor|devin|jules)/'
+          signed='noreply@anthropic\.com|noreply@openai\.com|cursoragent@cursor\.com|copilot@users\.noreply|copilot-swe-agent|devin-ai-integration|google-labs-jules|generated with \[?(claude code|codex)'
+          commits=$(gh api --paginate "repos/$REPO/pulls/$PR/commits" --jq '.[].commit | .message, .author.email, .committer.email')
+          if grep -qiE "$agents" <<< "$BRANCH" || grep -qiE "$signed" <<< "$commits"$'\n'"$BODY"; then
+            refuse "it looks written by an AI agent, and we don't take that from people we don't know yet."
+          fi
+
+          for issue in $(grep -oE '(#|/issues/)[0-9]+' <<< "$BODY" | grep -oE '[0-9]+' | sort -u | head -10 || true); do
+            assigned=$(gh api "repos/$REPO/issues/$issue" --jq 'select(.state == "open" and .pull_request == null) | .assignees[].login' 2>/dev/null || true)
+            if grep -qixF -- "$AUTHOR" <<< "$assigned"; then echo "Assigned to #$issue"; exit 0; fi
+          done
+          refuse "it isn't linked to an open issue assigned to you."
