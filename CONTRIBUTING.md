@@ -14,9 +14,20 @@ Thanks for lending a hand! Bug reports, ideas, translations, documentation and c
 
 Looking for a first task? Try the issues labelled [good first issue](https://github.com/issues?q=org%3Aopen-pokko+is%3Aopen+label%3A%22good+first+issue%22).
 
+## Your first contribution
+
+We want to work with people, not with bots. So, until a first change of yours is merged in a repository:
+
+1. **Comment on the issue** you want, or open one. Say in your own words how you would do it. No need to be an expert, questions are welcome.
+2. **Wait until a maintainer assigns it to you**, before you write the code.
+3. **Write the change yourself**, without an AI agent. Asking an AI to explain something is fine, letting it do the work is not.
+4. Put `Closes #<issue>` in the description of your pull request.
+
+A pull request without an issue assigned to its author, or signed by an AI agent, is closed automatically. If that was a mistake, reply on it: a person reads it. This is also true for a typo or a Pok for the Shop: open an issue, it only takes a minute.
+
 ## Sending a change
 
-1. For anything bigger than a small fix, open an issue first, so we agree on the idea before you spend time on it.
+1. Already contributed? For anything bigger than a small fix, still open an issue first, so we agree on the idea before you spend time on it.
 2. Fork the repository and create a branch.
 3. Make your change. One topic per pull request: it is much easier to review.
 4. Run the tests (below).
@@ -39,7 +50,7 @@ Looking for a first task? Try the issues labelled [good first issue](https://git
 - Keep it simple: short code, few dependencies, no configuration nobody asked for.
 - In open-pokko, the interface is written in French, and the French text is the key of the translation. Add the English in `web/lib/i18n/en.ts` ([how languages work](https://github.com/open-pokko/open-pokko/blob/main/docs/configuration.md#language)). Not comfortable in French? Say so in the pull request and we'll help.
 - Anything that lets a Pok change or send something must ask for approval.
-- Code written with an AI is fine, as long as you have read it, tested it and can explain it.
+- Once a first change of yours is merged, code written with an AI is fine, as long as you have read it, tested it and can explain it. Bots are never accepted.
 - Never commit a key, a token or someone's personal data.
 
 By contributing, you agree that your work is published under the [MIT license](LICENSE), and to follow the [code of conduct](CODE_OF_CONDUCT.md).

@@ -2,6 +2,7 @@
 
 <!-- What does it change for the person using it? Add a screenshot if it shows. -->
 
+<!-- First contribution? The issue must be assigned to you, or this is closed automatically. -->
 Closes #
 
 ## How I tested it
@@ -11,6 +12,7 @@ Closes #
 ## Checklist
 
 - [ ] One topic only
+- [ ] First contribution: I wrote this myself, without an AI agent
 - [ ] The tests pass
 - [ ] The documentation and translations are up to date, if needed
 - [ ] No key, token or personal data
