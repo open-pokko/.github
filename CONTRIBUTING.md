@@ -19,8 +19,8 @@ Looking for a first task? Try the issues labelled [good first issue](https://git
 Use the tools you like, AI included: what we want is a person behind the change, not an agent working on its own. So, until a first change of yours is merged in a repository:
 
 1. **[Join our Discord](https://discord.gg/SmmC2MztSM).** It is required to contribute: we like to know who we build with.
-2. **Introduce yourself** in `join-the-crew`: your GitHub name, the issue you want, and how you would do it, in your own words. No need to be an expert, questions are welcome.
-3. **Wait until a maintainer assigns you the issue**, before you write the code.
+2. **Link your GitHub account** with Pip, our bot, in `how-to-contribute`. It only reads your public profile. Then pick an issue, or a pull request that needs a hand, and say how you would do it, in your own words. No need to be an expert, questions are welcome.
+3. **Wait until the issue is assigned to you**, before you write the code. A maintainer reads every request, and Pip messages you with the answer.
 4. **Stay behind your change.** If an AI helped, read the code, test it, and be ready to explain it and answer the review yourself.
 5. Put `Closes #<issue>` in the description of your pull request.
 
