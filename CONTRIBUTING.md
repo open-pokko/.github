@@ -12,17 +12,18 @@ Thanks for lending a hand! Bug reports, ideas, translations, documentation and c
 | Share a Pok | The [Shop](https://github.com/open-pokko/shop/blob/main/CONTRIBUTING.md) |
 | Report a security problem | [Privately](SECURITY.md), never in an issue |
 
-Looking for a first task? Try the issues labelled [good first issue](https://github.com/issues?q=org%3Aopen-pokko+is%3Aopen+label%3A%22good+first+issue%22).
+Looking for a first task? Come and tell us what you feel like doing [on Discord](https://discord.gg/SmmC2MztSM): we'll find one with you.
 
 ## Your first contribution
 
 Use the tools you like, AI included: what we want is a person behind the change, not an agent working on its own. So, until a first change of yours is merged in a repository:
 
 1. **[Join our Discord](https://discord.gg/SmmC2MztSM).** It is required to contribute: we like to know who we build with.
-2. **Link your GitHub account** with Pip, our bot, in `how-to-contribute`. It only reads your public profile, once, and [its code is public](https://github.com/open-pokko/pip#your-github-account). Then pick an issue, or a pull request that needs a hand, and say how you would do it, in your own words. No need to be an expert, questions are welcome.
-3. **Wait until the issue is assigned to you**, before you write the code. A maintainer reads every request, and Pip messages you with the answer.
-4. **Stay behind your change.** If an AI helped, read the code, test it, and be ready to explain it and answer the review yourself.
-5. Put `Closes #<issue>` in the description of your pull request.
+2. **Link your GitHub account** with Pip, our bot, in `how-to-contribute`. It only reads your public profile, once, and [its code is public](https://github.com/open-pokko/pip#your-github-account).
+3. **Tell us what you'd like to do**, in `ideas`, and how you would go about it, in your own words. No need to be an expert, questions are welcome. If it fits, we open the issue together. If one is already open, ask for it with Pip.
+4. **Wait until the issue is assigned to you**, before you write the code. A maintainer reads every request.
+5. **Stay behind your change.** If an AI helped, read the code, test it, and be ready to explain it and answer the review yourself.
+6. Put `Closes #<issue>` in the description of your pull request.
 
 A pull request from a bot, or without an issue assigned to its author, is closed automatically. If that was a mistake, reply on it: a person reads it. This is also true for a typo or a Pok for the Shop. Reporting a bug or suggesting an idea doesn't need Discord.
 
