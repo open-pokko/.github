@@ -37,6 +37,8 @@ Only the first one is needed. Add the others when you want them.
 
 ## Join in
 
+**[Come say hi on Discord](https://discord.gg/SmmC2MztSM)**: help, ideas, and the place to start if you want to contribute.
+
 It is early days, so things still move and break. Found a bug or have an idea? [Open an issue](https://github.com/open-pokko/open-pokko/issues). Want to write some code? Start with [the guide](https://github.com/open-pokko/.github/blob/main/CONTRIBUTING.md). Made a Pok you like? [Add it to the Shop](https://github.com/open-pokko/shop#add-your-pok).
 
 Everything is under the MIT license.
