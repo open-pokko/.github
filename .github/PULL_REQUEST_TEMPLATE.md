@@ -12,7 +12,7 @@ Closes #
 ## Checklist
 
 - [ ] One topic only
-- [ ] First contribution: I wrote this myself, without an AI agent
+- [ ] I'm a person, I read and tested this code, and I can explain it, even if an AI helped
 - [ ] The tests pass
 - [ ] The documentation and translations are up to date, if needed
 - [ ] No key, token or personal data

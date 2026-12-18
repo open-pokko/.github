@@ -5,6 +5,9 @@
 # on public repositories, for good reasons, and a fork's pull_request cannot close anything.
 # It never checks out a pull request: it only reads its text.
 #
+# Code written with an AI is fine: what we want is a person behind it, and that is what
+# the maintainer checks before assigning the issue.
+#
 # It closes a pull request once. A maintainer who reopens it has the last word.
 name: Gate
 
@@ -32,11 +35,6 @@ jobs:
         run: |
           set -euo pipefail
 
-          # The signatures that coding agents leave by default. An agent that hides them
-          # still needs a maintainer to assign it an issue.
-          agents='^(claude|codex|copilot|cursor|devin|jules)/'
-          signed='noreply@anthropic\.com|noreply@openai\.com|cursoragent@cursor\.com|copilot@users\.noreply|copilot-swe-agent|devin-ai-integration|google-labs-jules|generated with \[?(claude code|codex)'
-
           refuse() {
             echo "#$pr by $author: closed, $1"
             # Closed first: if the comment fails, the door still did its job.
@@ -50,10 +48,10 @@ jobs:
           }
 
           check() {
-            local known kind branch body commits comments issue assigned
+            local known kind body comments issue assigned
             pr=$(jq -r .number <<< "$1"); author=$(jq -r .user.login <<< "$1")
             known=$(jq -r .author_association <<< "$1"); kind=$(jq -r .user.type <<< "$1")
-            branch=$(jq -r .head.ref <<< "$1"); body=$(jq -r '.body // ""' <<< "$1")
+            body=$(jq -r '.body // ""' <<< "$1")
 
             # CONTRIBUTOR: someone who already had a change merged here.
             case "$known" in OWNER|MEMBER|COLLABORATOR|CONTRIBUTOR) echo "#$pr by $author: known ($known)"; return ;; esac
@@ -63,11 +61,6 @@ jobs:
             if grep -qF '<!-- gate -->' <<< "$comments"; then echo "#$pr by $author: reopened by a maintainer"; return; fi
 
             if [ "$kind" = "Bot" ]; then refuse "we don't accept pull requests from bots."; return; fi
-
-            commits=$(gh api --paginate "repos/$REPO/pulls/$pr/commits" --jq '.[].commit | .message, .author.email, .committer.email')
-            if grep -qiE "$agents" <<< "$branch" || grep -qiE "$signed" <<< "$commits"$'\n'"$body"; then
-              refuse "it looks written by an AI agent, and we don't take that from people we don't know yet."; return
-            fi
 
             for issue in $(grep -oE '(#|/issues/)[0-9]+' <<< "$body" | grep -oE '[0-9]+' | sort -u | head -10 || true); do
               assigned=$(gh api "repos/$REPO/issues/$issue" --jq 'select(.state == "open" and .pull_request == null) | .assignees[].login' 2>/dev/null || true)
