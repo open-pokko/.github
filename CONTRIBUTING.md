@@ -56,4 +56,4 @@ A pull request from a bot, or without an issue assigned to its author, is closed
 - Code written with an AI is fine, as long as you have read it, tested it and can explain it. Agents working on their own are not.
 - Never commit a key, a token or someone's personal data.
 
-By contributing, you agree that your work is published under the [MIT license](LICENSE), and to follow the [code of conduct](CODE_OF_CONDUCT.md).
+By contributing, you agree that your work is published under the [MITNC-1.0 license](LICENSE), and to follow the [code of conduct](CODE_OF_CONDUCT.md).

@@ -34,6 +34,7 @@ Only the first one is needed. Add the others when you want them.
 | <img src="https://raw.githubusercontent.com/open-pokko/.github/main/profile/icons/nori.svg" width="24" align="top" alt="">&nbsp;**[den](https://github.com/open-pokko/den)** | A shared memory: linked Markdown notes you can read, fix and delete |
 | <img src="https://raw.githubusercontent.com/open-pokko/.github/main/profile/icons/hana.svg" width="24" align="top" alt="">&nbsp;**[chirp](https://github.com/open-pokko/chirp)** | A voice and ears, running on your own machine |
 | <img src="https://raw.githubusercontent.com/open-pokko/.github/main/profile/icons/kumo.svg" width="24" align="top" alt="">&nbsp;**[shop](https://github.com/open-pokko/shop)** | New friends: Poks made by the community, checked before they move in |
+| <img src="https://raw.githubusercontent.com/open-pokko/.github/main/profile/icons/hoshi.svg" width="24" align="top" alt="">&nbsp;**[mini-apps](https://github.com/open-pokko/mini-apps)** | New tricks: small apps for your Pokko, signed, checked and locked in |
 
 And <img src="https://raw.githubusercontent.com/open-pokko/.github/main/profile/icons/pip.svg" width="24" align="top" alt=""> **[pip](https://github.com/open-pokko/pip)**, the bot that looks after our Discord.
 
