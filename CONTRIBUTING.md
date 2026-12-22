@@ -37,6 +37,8 @@ A pull request from a bot, or without an issue assigned to its author, is closed
 
 `main` is protected: every change goes through a pull request, with passing tests and a review. Pull requests are squashed into one commit, whose message is the pull request's title. Start it with `feat:`, `fix:`, `docs:` or `chore:`.
 
+In open-pokko, open your pull request against `dev`, the default branch. `main` only takes `dev`, when a version is ready.
+
 ## Running the tests
 
 | Repository | Commands |
